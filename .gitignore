@@ -1,0 +1,6 @@
+.vs
+venv
+tmp
+*.pyc
+models
+images
